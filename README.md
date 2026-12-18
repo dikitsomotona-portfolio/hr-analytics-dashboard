@@ -83,7 +83,7 @@ The dashboard focuses on understanding:
 
 The project uses an employee dataset containing 3,000 records, with information on gender, age, department, monthly salary and performance scores.
 
-**Download Dataset:** [HR Workforce Dataset](data/BDM%20pty%20LTD.xlsx)
+**Download Dataset:** [HR Workforce Dataset](BDM%20pty%20LTD.xlsx)
 
 ## 🎯 Key Skills Demonstrated
 
