@@ -38,7 +38,7 @@ This page provides an overview of the organisation's workforce, focusing on empl
 - Employees by Age Group and Gender
 - Employees by Department and Age Group
 
-**Dashboard:** [View HR Workforce Analytics](PASTE_PAGE_1_LINK_HERE)
+**Dashboard:** [View HR Workforce Analytics](https://app.powerbi.com/groups/me/reports/c82591b8-edda-4797-a74c-1bb9904d7b00/0c0c29a94081064783d6?experience=power-bi)
 
 ### 2. Compensation & Performance Analytics
 
@@ -64,7 +64,7 @@ This page examines employee compensation and performance across the organisation
 - Average Salary by Department
 - Employee Distribution by Performance Score
 
-**Dashboard:** [View Compensation & Performance Analytics](PASTE_PAGE_2_LINK_HERE)
+**Dashboard:** [View Compensation & Performance Analytics](https://app.powerbi.com/groups/me/reports/c82591b8-edda-4797-a74c-1bb9904d7b00/0c0c29a94081064783d6?experience=power-bi)
 
 ## 🔍 Analysis Areas
 
