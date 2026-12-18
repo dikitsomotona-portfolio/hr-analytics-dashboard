@@ -1,97 +1,105 @@
-# HR Analytics Dashboard
+# HR Workforce Analysis Dashboard
 
-## Project Overview
+## 📌 Project Overview
 
-This project focuses on cleaning, analysing and visualising HR data using Microsoft Power BI and Power Query.
+This project uses Microsoft Power BI to analyse employee workforce data, focusing on workforce composition, employee demographics, compensation and performance.
 
-The goal was to transform an initially inconsistent HR dataset into a cleaner and more reliable dataset and develop an interactive dashboard that provides insights into employees, salaries, performance and departmental trends.
+The dashboard provides an interactive view of the organisation's workforce, allowing users to explore employee distribution, salary patterns and performance across different departments.
 
-## Tools Used
+## 🛠️ Tools & Technologies
 
-* Microsoft Power BI
-* Power Query
-* Microsoft Excel
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Visualisation
+- Data Modelling
 
-## Data Quality Issues Identified
+## 📊 Dashboard Pages
 
-The initial HR dataset contained the following data-quality issues:
+### 1. HR Workforce Analytics
 
-* **National ID:** Some National ID values contained only 6, 7 or 8 digits instead of the expected 9-digit format.
-* **Age:** Some employee age values were missing (`null`).
-* **Monthly Salary:** Some monthly salary values were missing (`null`).
-* **Performance Score:** Some employee performance scores were missing (`null`).
+This page provides an overview of the organisation's workforce, focusing on employee demographics and departmental distribution.
 
-## Data Cleaning and Transformation
+**Key Performance Indicators (KPIs)**
 
-The identified issues were addressed using Power Query.
+- Total Employees
+- Average Age
+- Male Employees
+- Female Employees
 
-### National ID Standardisation and Validation
+**Interactive Filters**
 
-National ID values were standardised to a **9-digit format** because Botswana Omang numbers consist of 9 digits. Values with fewer digits were padded with leading zeros where necessary.
+- Gender
+- Department
 
-The National ID was also checked against the employee's recorded gender. In a Botswana Omang number, the **5th digit indicates sex**:
+**Visualisations**
 
-* `1` = Male
-* `2` = Female
+- Employees by Department and Gender
+- Employees by Age Group and Gender
+- Employees by Department and Age Group
 
-This validation was used to identify records where the National ID and recorded gender did not correspond. The National ID was then corrected where necessary based on the recorded gender.
+**Dashboard:** [View HR Workforce Analytics](PASTE_PAGE_1_LINK_HERE)
 
-### Missing Values
+### 2. Compensation & Performance Analytics
 
-* **Age:** Missing values were replaced using the median age of the dataset.
-* **Monthly Salary:** Missing values were replaced using the median salary for the employee's department.
-* **Performance Score:** Missing values were replaced using the median performance score.
+This page examines employee compensation and performance across the organisation.
 
-Separate cleaned fields were created while retaining the original values, allowing the cleaning and validation process to be reviewed.
+**Key Performance Indicators (KPIs)**
 
-## Dashboard Features
+- Total Monthly Payroll
+- Average Monthly Salary
+- Highest Performance Score
+- Average Performance Score
 
-The dashboard provides an overview of:
+**Interactive Filters**
 
-* Total number of employees
-* Average employee age
-* Average monthly salary
-* Average performance score
-* Employee distribution by department
-* Gender composition
-* Average salary by department
-* Average performance by department
-* Relationship between employee age and salary
+- Department
+- Performance Score
+- Gender
 
-Interactive filters allow users to explore the data by:
+**Visualisations**
 
-* Department
-* Gender
+- Average Performance Score by Department
+- Average Salary by Performance Score
+- Average Salary by Department
+- Employee Distribution by Performance Score
 
-## Key Skills Demonstrated
+**Dashboard:** [View Compensation & Performance Analytics](PASTE_PAGE_2_LINK_HERE)
 
-This project demonstrates practical skills in:
+## 🔍 Analysis Areas
 
-* Data cleaning and transformation
-* Power Query
-* Data quality validation
-* Data analysis
-* Data visualisation
-* Dashboard development
-* Business intelligence
-* Handling missing data
-* Creating meaningful analytical views from raw data
+The dashboard focuses on understanding:
 
-## Project Files
+- Overall workforce composition
+- Employee distribution across departments
+- Workforce demographics by age group and gender
+- Monthly payroll and average salary patterns
+- Differences in average salaries across departments
+- Employee performance distribution
+- Performance comparisons across departments
+- Salary patterns across employee performance scores
 
-| [Dikitso Motona IDA Portfolio.pbix](Dikitso%20Motona%20IDA%20Portfolio.pbix) | Power BI dashboard containing the data, transformations and visualisations |
+## 📊 Dataset
 
-## How to Access the Dashboard
+The project uses an employee dataset containing 3,000 records, with information on gender, age, department, monthly salary and performance scores.
 
-The Power BI dashboard is provided as a `.pbix` file.
+**Download Dataset:** [HR Workforce Dataset](data/BDM_Workforce_Dataset.xlsx)
 
-To view and interact with the dashboard:
+## 🎯 Key Skills Demonstrated
 
-1. Download the `.pbix` file from this repository.
-2. Open it using Microsoft Power BI Desktop.
-3. Explore the dashboard and its interactive filters.
+- Power BI Dashboard Development
+- Data Cleaning and Transformation
+- Power Query
+- DAX Measures and Calculated Columns
+- Data Modelling
+- Data Visualisation
+- KPI Development
+- Interactive Dashboard Design
+- Workforce Analytics
+- Compensation and Performance Analysis
 
-## Project Outcome
+## 🏆 Project Outcome
 
-The project demonstrates the process of taking an initially inconsistent HR dataset, applying data-cleaning and validation techniques and transforming it into an interactive business intelligence dashboard.
+The project demonstrates the use of Power BI to transform employee data into an interactive HR analytics dashboard.
 
+It provides insights into workforce composition, departmental distribution, compensation patterns and employee performance, supporting data-driven workforce analysis and decision-making.
